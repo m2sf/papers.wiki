@@ -1,5 +1,7 @@
-### TO DO
+### Work in Progress
 * Type Safe Indeterminate Records
+
+### TO DO
 * Wirthian Macros
 * The R10 Type System
 * The Security Perimeter Principle
