@@ -1,5 +1,5 @@
 ### Work in Progress
-* Type Safe Indeterminate Records
+* [Type Safe Indeterminate Records](https://github.com/m2sf/papers/tree/master/indeterminate-records)
 
 ### Work in the Pipeline
 * Wirthian Macros
