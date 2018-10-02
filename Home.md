@@ -1,7 +1,7 @@
 ### Work in Progress
 * Type Safe Indeterminate Records
 
-### TO DO
+### Work in the Pipeline
 * Wirthian Macros
 * The R10 Type System
 * The Security Perimeter Principle
